@@ -16,21 +16,23 @@ permalink: /research/
   * [cemmap version](https://www.cemmap.ac.uk/publication/minimax-risk-and-uniform-convergence-rates-for-nonparametric-dyadic-regression/)
 <br/>
 <br/>
-1. ["Homophily and transitivity in dynamic network formation,"]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/DynamicNetworks/Homophily_and_Transitivity_April2016.pdf) revision requested by the _Review of Economic Studies_, 2016, also available as a [CEMMAP](http://www.cemmap.ac.uk/publication/id/8238) Working paper
-  * iPython [Notebook]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/DynamicNetworks/Dynamic_Networks_Notebook_1.ipynb) to replicate figures and Monte Carlos
-<br/>
-<br/>        
 
 ### Publications     
 
 _(Note: documents made available for personal study/use only)_
 <br/>
 <br/>
-1.  ["An optimal test for strategic interaction in network formation games"]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/Testing_Paper/Optimal_Testing_for_Strategic_Interaction_rev4.pdf) conditonally accepted by the _Review of Economic Studies_, 2024 (w/ Andrin Pelican)
-  * [Supplemental Web Appendix]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/Testing_Paper/Optimal_Testing_for_Strategic_Interaction_rev4_Supplemental_Appendix.pdf)
-  * [arXiv version](http://arxiv.org/abs/2009.00212)
-  * [cemmap version](https://www.cemmap.ac.uk/publication/an-optimal-test-for-strategic-interaction-in-social-and-economic-network-formation-between-heterogeneous-agents-2/)
-  * [nber version](https://www.nber.org/papers/w27793)
+1. ["Homophily and transitivity in dynamic network formation,"]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/JBES_Lecture_Main_Paper.pdf) forthcoming in _Journal of Business and Economic Statistics_, 2026 (w/ Kevin Dano and Yassine Sbai Sassi)
+ * [Supplemental Web Appendix]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/JBES_Lecture_Web_Appendix.pdf)
+ * [Rejoinder]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/JBES_Lecture_Rejoinder.pdf)
+ * _Note: This is a completely re-written and substantially extended version of a older working paper under the same new title. The new work, which was done in collaboration with Kevin Dano and Yassine Sbai Sassi, was presented as the ``JBES Lecture" at the 2026 AEA/ASSA Meetings in Philadelphia. The paper will appear with discussion and our rejoinder.
+<br/>
+<br/>        
+1. ["An optimal test for strategic interaction in network formation games"]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/Testing_Paper/Optimal_Testing_for_Strategic_Interaction_Main_Paper_Corrected.pdf) forthcoming in the _Review of Economic Studies_, 2026 (w/ Andrin Pelican)
+  * [Supplemental Web Appendix]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/Testing_Paper/Optimal_Testing_for_Strategic_Interaction_Web_Appendix_Final.pdf)
+  * [(older) arXiv version](http://arxiv.org/abs/2009.00212)
+  * [(older) cemmap version](https://www.cemmap.ac.uk/publication/an-optimal-test-for-strategic-interaction-in-social-and-economic-network-formation-between-heterogeneous-agents-2/)
+  * [(older) nber version](https://www.nber.org/papers/w27793)
   * Python **uniform graph draw** module at [GitHub](https://github.com/AndrinPelican/ugd) and [PyPi](https://pypi.org/project/ugd/)
   * Tutorial and replication [Python Jupyter Notebook](https://github.com/bryangraham/Testing_Networks)
 <br/>
