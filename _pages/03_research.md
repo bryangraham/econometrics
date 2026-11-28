@@ -22,9 +22,9 @@ permalink: /research/
 _(Note: documents made available for personal study/use only)_
 <br/>
 <br/>
-1. ["Homophily and transitivity in dynamic network formation,"]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/JBES_Lecture_Main_Paper.pdf) forthcoming in _Journal of Business and Economic Statistics_, 2026 (w/ Kevin Dano and Yassine Sbai Sassi)
- * [Supplemental Web Appendix]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/JBES_Lecture_Web_Appendix.pdf)
- * [Rejoinder]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/JBES_Lecture_Rejoinder.pdf)
+1. ["Homophily and transitivity in dynamic network formation,"]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/DynamicsNetworks/JBES_Lecture_Main_Paper.pdf) forthcoming in _Journal of Business and Economic Statistics_, 2026 (w/ Kevin Dano and Yassine Sbai Sassi)
+ * [Supplemental Web Appendix]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/DynamicsNetworks/JBES_Lecture_Web_Appendix.pdf)
+ * [Rejoinder]({{ site.url }}{{ site.baseurl}}/downloads/working_papers/DynamicsNetworks/JBES_Lecture_Rejoinder.pdf)
  * _Note: This is a completely re-written and substantially extended version of a older working paper under the same new title. The new work, which was done in collaboration with Kevin Dano and Yassine Sbai Sassi, was presented as the ``JBES Lecture" at the 2026 AEA/ASSA Meetings in Philadelphia. The paper will appear with discussion and our rejoinder.
 <br/>
 <br/>        
